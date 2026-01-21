@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginBox">
+  <h2>Admin Login</h2>
+  <input id="auser" placeholder="Username">
+  <input id="apass" type="password" placeholder="Password">
+  <button onclick="adminLogin()">Login</button>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" style="display:none;">
+
+  <button class="logout" onclick="adminLogout()">Logout</button>
+
+  <!-- ADD EMPLOYEE -->
+  <h3>Add Employee</h3>
+  <input id="empId" placeholder="Employee ID">
+  <input id="empName" placeholder="Employee Name">
+  <input id="empPass" placeholder="Password">
+  <button onclick="addEmployee()">Add Employee</button>
+
+  <!-- EMPLOYEE DETAILS -->
+  <h3>Employee Details</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Emp ID</th>
+        <th>Name</th>
+        <th>Password</th>
+        <th>Total Requests</th>
+        <th>Approved</th>
+        <th>Rejected</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="empTable"></tbody>
+  </table>
+
+  <!-- PENDING REQUESTS -->
+  <h3>Pending Requests</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Emp ID</th>
+        <th>Day</th>
+        <th>Shift</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="reqTable"></tbody>
+  </table>
+
+  <!-- APPROVED SHIFTS -->
+  <h3>Approved Shifts</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Emp ID</th>
+        <th>Day</th>
+        <th>Shift</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="approvedTable"></tbody>
+  </table>
+
+  <!-- REJECTED REQUESTS -->
+  <h3>Rejected Requests</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Emp ID</th>
+        <th>Day</th>
+        <th>Shift</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody id="rejectedTable"></tbody>
+  </table>
+
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard</title>
+  <link rel="stylesheet" href="user.css">
+</head>
+
+<body>
+
+  <!-- USER LOGIN -->
+  <div id="login">
+    <h2>User Login</h2>
+    <input id="uid" placeholder="Employee ID">
+    <input id="upass" type="password" placeholder="Password">
+    <button onclick="loginUser()">Login</button>
+  </div>
+
+  <!-- USER DASHBOARD -->
+  <div id="dash" style="display:none;">
+    <button onclick="logout()">Logout</button>
+
+    <h2 id="welcomeText"></h2>
+
+    <h3>Request Shift</h3>
+    <select id="day">
+      <option>Monday</option>
+      <option>Tuesday</option>
+      <option>Wednesday</option>
+    </select>
+
+    <select id="shift">
+      <option>Morning</option>
+      <option>Evening</option>
+      <option>Night</option>
+    </select>
+
+    <button onclick="sendRequest()">Send Request</button>
+
+    <hr>
+
+    <h3>My Pending Requests</h3>
+    <ul id="pendingList"></ul>
+
+    <h3>My Request History</h3>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Shift</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="historyTable"></tbody>
+    </table>
+
+    <h3>Approved Shifts</h3>
+    <ul id="approvedList"></ul>
+  </div>
+
+  <script src="user.js"></script>
+</body>
+
+</html>

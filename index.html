@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="box">
+  <h2>Shift Preference System</h2>
+
+  <a href="admin.html" target="blank">Admin Login</a>
+  <a href="user.html" target="blank">Employee Login</a>
+
+  <div class="note">
+    Demo project – Frontend only
+  </div>
+</div>
+
+<script>
+  // ROLE-BASED AUTO REDIRECT
+  if (localStorage.getItem("adminLoggedIn") === "true") {
+    window.location.href = "admin.html";
+  } else if (localStorage.getItem("loggedUser")) {
+    window.location.href = "user.html";
+  }
+</script>
+
+</body>
+</html>
